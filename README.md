@@ -122,6 +122,6 @@ Do you want to perform another prediction? (y/N):
 Developed for **CME 3205 – Operating Systems** at Dokuz Eylül University, Department of Computer Engineering.
 
 ## GROUP 09
--Murathan ALDEMİR
--Samet Çağlar KILIÇ
--Samet ŞENTÜRK
+- Murathan ALDEMİR
+- Samet Çağlar KILIÇ
+- Samet ŞENTÜRK
