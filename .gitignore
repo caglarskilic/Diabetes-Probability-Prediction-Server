@@ -1,0 +1,4 @@
+diabetes_server
+diabetes_normalized.csv
+*.o
+*.out
