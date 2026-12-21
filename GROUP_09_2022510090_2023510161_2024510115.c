@@ -3,7 +3,7 @@
  * Multi-Threaded k-Nearest Neighbors (k-NN) Diabetes Probability Prediction Server
  *
  * Compile on Linux:
- *   gcc GROUP_XX_STUDENT1_STUDENT2.c -o diabetes_server -Wall -Wextra -pthread -lm
+ *   gcc GROUP_09_2022510090_2023510161_2024510115.c -o diabetes_server -Wall -Wextra -pthread -lm
  *
  * Run Server (Terminal 1):
  *   ./diabetes_server
